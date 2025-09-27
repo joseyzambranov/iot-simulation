@@ -1,0 +1,55 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+# Keep .env.example for template
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+
+# IDE and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Security sensitive files
+*.key
+*.pem
+*.crt
+*.cert
+config/secrets/
+secrets.json
+
+# Backup files
+*.bak
+*.backup
+*.tmp

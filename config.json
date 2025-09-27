@@ -1,0 +1,24 @@
+{
+  "backend_url": "http://localhost:8443",
+  "devices": [
+    {
+      "id": "${IOT_DEVICE_ID}",
+      "name": "${IOT_DEVICE_NAME}",
+      "type": "${IOT_DEVICE_TYPE}",
+      "api_key": "${IOT_DEVICE_API_KEY}",
+      "location": "${IOT_DEVICE_LOCATION}"
+    },
+    {
+      "id": "${IOT_MALICIOUS_DEVICE_ID}",
+      "name": "${IOT_MALICIOUS_DEVICE_NAME}",
+      "type": "MALICIOUS",
+      "api_key": "${IOT_DEVICE_API_KEY}",
+      "location": "Unknown Location"
+    }
+  ],
+  "simulation_settings": {
+    "heartbeat_interval_seconds": "${IOT_HEARTBEAT_INTERVAL_SECONDS}",
+    "access_control_frequency_seconds": ["${IOT_ACCESS_FREQUENCY_MIN_SECONDS}", "${IOT_ACCESS_FREQUENCY_MAX_SECONDS}"],
+    "malicious_frequency_minutes": ["${IOT_ATTACK_FREQUENCY_MIN_MINUTES}", "${IOT_ATTACK_FREQUENCY_MAX_MINUTES}"]
+  }
+}
